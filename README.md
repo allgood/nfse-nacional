@@ -5,7 +5,7 @@ Pacote para geração de NFSe Padrão Nacional (https://www.nfse.gov.br/) usando
 Este pacote é um fork de https://github.com/allgood/nfse-nacional e foi desenvolvido para atender algumas das minhas necessidades, implementei o que utilizei e a toque de caixa. Se quiser colaborar envie seu PR.
 
 
-** Neste pacote foi inplementado para Uso do IBS/CBS **
+** Neste pacote foi implementado para Uso do IBS/CBS **
 
 **Em desenvolvimento. Use por sua conta e risco.**
 
