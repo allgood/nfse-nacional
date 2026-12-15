@@ -4,6 +4,9 @@ Pacote para geração de NFSe Padrão Nacional (https://www.nfse.gov.br/) usando
 
 Este pacote foi desenvolvido para atender algumas das minhas necessidades, implementei o que utilizei e a toque de caixa. Se quiser colaborar envie seu PR.
 
+
+** Neste pacote foi iplementado pra Us do IBS/CBS **
+
 **Em desenvolvimento. Use por sua conta e risco.**
 
 ## Install
